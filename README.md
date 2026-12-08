@@ -2,12 +2,13 @@
 Native macOS SoundCloud client built with SwiftUI &amp; Liquid Glass. Features a 5-band AVAudioEngine EQ, menu bar mini-player, dynamic artwork full-screen mode, My Mix, MP3 downloads with ID3 tags, custom hotkeys, and 7 UI languages.
 
 <img width="1090" height="829" alt="Снимок экрана — 2026-12-08 в 18 37 59" src="https://github.com/user-attachments/assets/0f1eaf29-c7de-42a1-b4eb-f498807e0423" />
+<img width="1090" height="829" alt="Снимок экрана — 2026-12-08 в 18 36 14" src="https://github.com/user-attachments/assets/75c71337-c15e-4957-a3b7-ff55943bfeb7" />
 <img width="1090" height="829" alt="Снимок экрана — 2026-12-08 в 18 36 31" src="https://github.com/user-attachments/assets/5d014a7e-89a8-4d5f-9710-e67e6f2b951d" />
 <img width="1090" height="829" alt="Снимок экрана — 2026-12-08 в 18 36 22" src="https://github.com/user-attachments/assets/55ef9c76-e446-43d6-8df8-4dfe83046dca" />
 <img width="1090" height="829" alt="Снимок экрана — 2026-12-08 в 18 36 39" src="https://github.com/user-attachments/assets/c218909b-de2f-4e3a-908d-d5776969e12e" />
 <img width="1090" height="829" alt="Снимок экрана — 2026-12-08 в 18 36 29" src="https://github.com/user-attachments/assets/c23e9ede-0adb-45a0-8f19-b0c3136d0b50" />
 <img width="1090" height="829" alt="Снимок экрана — 2026-12-08 в 18 38 04" src="https://github.com/user-attachments/assets/33994925-7f9d-4a3a-894f-318698b79fa7" />
-<img width="1090" height="829" alt="Снимок экрана — 2026-12-08 в 18 36 14" src="https://github.com/user-attachments/assets/75c71337-c15e-4957-a3b7-ff55943bfeb7" />
+
 
 # SoundCloud Extended
 A native **macOS** desktop client for **SoundCloud** built with **SwiftUI** and **Liquid Glass**.
