@@ -2,7 +2,10 @@
 Native macOS SoundCloud client built with SwiftUI &amp; Liquid Glass. Features a 5-band AVAudioEngine EQ, menu bar mini-player, dynamic artwork full-screen mode, My Mix, MP3 downloads with ID3 tags, custom hotkeys, and 7 UI languages.
 ## Preview 
 
-https://github.com/user-attachments/assets/60de2b77-a5ac-45ef-863b-f9edbacb33ec
+
+https://github.com/user-attachments/assets/3eca96ce-0346-4da8-9fdd-84e26e76d525
+
+
 
 
 # SoundCloud Extended
